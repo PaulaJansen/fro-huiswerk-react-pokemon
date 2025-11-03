@@ -1,0 +1,21 @@
+.button-default {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+    border: 2px solid var(--color-text);
+    border-radius: 2px;
+    padding: 0.5rem 3rem;
+}
+
+.button-default:hover {
+    background-color: rgba(61, 125, 202, 0.85);
+    border: 2px solid var(--color-text);
+}
+
+.button-disabled {
+    background-color: rgba(61, 125, 202, 0.85);
+    border: 2px solid var(--color-text);
+    color: var(--color-text);
+    border-radius: 2px;
+    padding: 0.5rem 3rem;
+    cursor: not-allowed;
+}

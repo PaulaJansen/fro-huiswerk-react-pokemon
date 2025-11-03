@@ -1,0 +1,47 @@
+.card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem 0;
+    gap: 2rem;
+    background-color: var(--color-white);
+    width: 14rem;
+}
+
+.image-pokemon {
+    width: 5rem;
+    height: 5rem;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.list-wrapper {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    align-items: center;
+    width: 100%;
+    gap: 0.5rem;
+}
+
+.abilities-list {
+    list-style-type: none;
+    color: var(--color-text);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.2rem;
+}
+
+.abilities-list-item {
+    background-color: rgba(61, 125, 202, 0.45);
+    border-radius: 2px;
+    padding: 0.2rem;
+    width: 80%;
+    text-align: center;
+}
